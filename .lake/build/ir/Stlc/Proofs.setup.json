@@ -1,0 +1,11 @@
+{"plugins": [],
+ "package": "lean-stlc",
+ "options": {},
+ "name": "Stlc.Proofs",
+ "isModule": false,
+ "importArts":
+ {"Stlc.Spec":
+  ["/Users/asarkisyan/Documents/lean-stlc/.lake/build/lib/lean/Stlc/Spec.olean"],
+  "Stlc.Defs":
+  ["/Users/asarkisyan/Documents/lean-stlc/.lake/build/lib/lean/Stlc/Defs.olean"]},
+ "dynlibs": []}

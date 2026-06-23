@@ -1,0 +1,31 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["30c5883360aab514.olean"],
+  "m": false,
+  "i": "f3c4f4793870dc3b.ilean",
+  "c": "4eb53587b6f13432.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/asarkisyan/Documents/lean-stlc/.lake/build/lib/lean /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean /Users/asarkisyan/Documents/lean-stlc/Stlc/Defs.lean -o /Users/asarkisyan/Documents/lean-stlc/.lake/build/lib/lean/Stlc/Defs.olean -i /Users/asarkisyan/Documents/lean-stlc/.lake/build/lib/lean/Stlc/Defs.ilean -c /Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/Stlc/Defs.c --setup /Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/Stlc/Defs.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Stlc.Defs:deps",
+   [["deps",
+     [["«lean-stlc»/Stlc:extraDep",
+       [["@«lean-stlc»:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["/Users/asarkisyan/Documents/lean-stlc/Stlc/Defs.lean", "694df9b1fe9cef4a"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: Stlc.Defs", "e6972602b81ed17b"],
+  ["Package.id?: (some lean-stlc)", "ae24a5a32058e23e"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "958f22b7ef9e8306"}

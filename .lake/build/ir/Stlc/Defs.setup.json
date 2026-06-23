@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "lean-stlc",
+ "options": {},
+ "name": "Stlc.Defs",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

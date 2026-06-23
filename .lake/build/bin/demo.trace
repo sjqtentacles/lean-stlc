@@ -1,0 +1,25 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "afe29f0c656589b0",
+ "log":
+ [{"message":
+   ".> MACOSX_DEPLOYMENT_TARGET=99.0 /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/clang -o /Users/asarkisyan/Documents/lean-stlc/.lake/build/bin/demo @/Users/asarkisyan/Documents/lean-stlc/.lake/build/bin/demo.rsp",
+   "level": "trace"}],
+ "inputs":
+ [["linkObjs",
+   [["/Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/DemoMain.c.o.export",
+     "046bd08f2e862a86"],
+    ["/Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/Stlc/Defs.c.o.export",
+     "2661e03fea44dfdd"],
+    ["/Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/Stlc/Spec.c.o.export",
+     "49e15685aa0fcc2a"],
+    ["/Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/Stlc/Proofs.c.o.export",
+     "cc0ddd9d4292fb7a"],
+    ["/Users/asarkisyan/Documents/lean-stlc/.lake/build/ir/Stlc.c.o.export",
+     "674d15b388cb238c"]]],
+  ["linkLibs", "00000000000006bb"],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["traceArgs: #[]", "00000000000006bb"],
+  ["arm64-apple-darwin24.6.0", "77c16133d139df5a"]],
+ "depHash": "7e251543465eb70d"}

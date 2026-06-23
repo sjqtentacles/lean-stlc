@@ -1,0 +1,21 @@
+name = "lean-stlc"
+version = "0.1.0"
+defaultTargets = ["Stlc"]
+keywords = ["stlc","lambda-calculus","type-soundness","progress","preservation","lean4","formal-verification"]
+
+[[lean_lib]]
+name = "Stlc"
+
+[[lean_lib]]
+name = "TestVectors"
+
+[[lean_lib]]
+name = "CheckAxioms"
+
+[[lean_exe]]
+name = "test"
+root = "TestMain"
+
+[[lean_exe]]
+name = "demo"
+root = "DemoMain"
